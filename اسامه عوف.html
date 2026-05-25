@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello, HTML!</h1>
+</body>
+</html><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>فضيلة الشيخ أسامة عوف</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<!-- Animations -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* ================= BACKGROUND ================= */
+
+.background{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-10;
+overflow:hidden;
+background:
+radial-gradient(circle at top left,#3b2a00 0%,transparent 30%),
+radial-gradient(circle at bottom right,#1a1a1a 0%,transparent 30%),
+linear-gradient(130deg,#000,#050505,#0a0a0a);
+}
+
+.background span{
+position:absolute;
+display:block;
+border-radius:50%;
+background:#d4af37;
+box-shadow:0 0 25px #d4af37;
+animation:stars linear infinite;
+opacity:.7;
+}
+
+@keyframes stars{
+
+0%{
+transform:translateY(100vh) scale(0);
+opacity:0;
+}
+
+50%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-10vh) scale(1.6);
+opacity:0;
+}
+
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.45);
+backdrop-filter:blur(12px);
+border-bottom:1px solid rgba(255,255,255,.08);
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-weight:900;
+color:#d4af37;
+text-shadow:0 0 20px #d4af37;
+}
+
+nav ul{
+display:flex;
+gap:28px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#fff;
+font-weight:700;
+transition:.4s;
+}
+
+nav ul li a:hover{
+color:#d4af37;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:140px 8% 80px;
+}
+
+.hero-content{
+max-width:1100px;
+}
+
+.hero h1{
+font-size:88px;
+font-weight:900;
+line-height:1.2;
+margin-bottom:25px;
+background:linear-gradient(to right,#fff,#d4af37);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+font-size:24px;
+line-height:2.2;
+color:#ddd;
+margin-bottom:40px;
+}
+
+.hero-buttons{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:18px 45px;
+border-radius:60px;
+text-decoration:none;
+font-weight:900;
+font-size:18px;
+transition:.5s;
+}
+
+.btn-gold{
+background:linear-gradient(45deg,#d4af37,#f7e08b);
+color:#000;
+box-shadow:0 0 35px #d4af37;
+}
+
+.btn-dark{
+background:#111;
+border:1px solid #d4af37;
+color:#fff;
+}
+
+.btn:hover{
+transform:translateY(-8px) scale(1.05);
+}
+
+/* ================= SECTIONS ================= */
+
+.section{
+padding:110px 8%;
+}
+
+.section-title{
+font-size:58px;
+font-weight:900;
+text-align:center;
+margin-bottom:70px;
+color:#d4af37;
+}
+
+/* ================= CARDS ================= */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
+padding:40px;
+border-radius:30px;
+backdrop-filter:blur(10px);
+transition:.5s;
+position:relative;
+overflow:hidden;
+}
+
+.card::before{
+content:'';
+position:absolute;
+width:200px;
+height:200px;
+background:#d4af3710;
+border-radius:50%;
+top:-80px;
+left:-80px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#d4af37;
+box-shadow:0 0 40px rgba(212,175,55,.25);
+}
+
+.card i{
+font-size:45px;
+color:#d4af37;
+margin-bottom:20px;
+}
+
+.card h3{
+font-size:28px;
+margin-bottom:18px;
+}
+
+.card p{
+line-height:2.1;
+color:#ddd;
+font-size:17px;
+}
+
+/* ================= COUNTERS ================= */
+
+.counter-wrapper{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.counter-box{
+padding:45px;
+background:linear-gradient(145deg,#111,#1c1c1c);
+border-radius:25px;
+text-align:center;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.counter{
+font-size:65px;
+font-weight:900;
+color:#d4af37;
+}
+
+.counter-box h4{
+margin-top:15px;
+font-size:22px;
+}
+
+/* ================= VIDEO LINKS ================= */
+
+.video-links{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.video-links a{
+padding:18px 35px;
+border-radius:60px;
+background:#111;
+border:1px solid #d4af37;
+text-decoration:none;
+font-weight:800;
+color:#fff;
+transition:.4s;
+}
+
+.video-links a:hover{
+background:#d4af37;
+color:#000;
+transform:scale(1.08);
+}
+
+/* ================= CONTACT ================= */
+
+.contact-box{
+max-width:850px;
+margin:auto;
+background:rgba(255,255,255,.04);
+padding:50px;
+border-radius:30px;
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+}
+
+.input-group{
+margin-bottom:25px;
+}
+
+.input-group input,
+.input-group textarea{
+width:100%;
+padding:18px;
+background:#111;
+border:none;
+outline:none;
+border-radius:18px;
+color:#fff;
+font-size:18px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.input-group textarea{
+height:180px;
+resize:none;
+}
+
+.send-btn{
+width:100%;
+padding:18px;
+background:linear-gradient(45deg,#d4af37,#fff0a6);
+border:none;
+border-radius:18px;
+font-size:22px;
+font-weight:900;
+cursor:pointer;
+transition:.4s;
+}
+
+.send-btn:hover{
+transform:scale(1.03);
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+padding:60px 8%;
+text-align:center;
+background:#020202;
+border-top:1px solid rgba(255,255,255,.08);
+}
+
+footer h2{
+font-size:35px;
+margin-bottom:18px;
+color:#d4af37;
+}
+
+footer p{
+line-height:2;
+color:#aaa;
+}
+
+.socials{
+margin-top:30px;
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.socials a{
+width:60px;
+height:60px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+background:#111;
+color:#d4af37;
+font-size:24px;
+transition:.5s;
+text-decoration:none;
+}
+
+.socials a:hover{
+background:#d4af37;
+color:#000;
+transform:translateY(-8px);
+}
+
+.creator{
+margin-top:35px;
+font-size:14px;
+color:#666;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:50px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.section-title{
+font-size:40px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Animated Background -->
+
+<div class="background" id="bg"></div>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+الشيخ أسامة عوف
+</div>
+
+<ul>
+<li><a href="#about">نبذة</a></li>
+<li><a href="#mosques">المساجد</a></li>
+<li><a href="#videos">الفيديوهات</a></li>
+<li><a href="#contact">تواصل</a></li>
+</ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-content" data-aos="zoom-in">
+
+<h1>
+فضيلة الشيخ أسامة عوف
+</h1>
+
+<p>
+إمام وخطيب جامع الخياط بمدينة مسير بمحافظة كفر الشيخ، وصاحب رسالة دعوية راقية تهدف إلى نشر العلم النافع والكلمة الطيبة والأخلاق الإسلامية السمحة بين الناس.
+<br><br>
+يقدم فضيلته محتوى دعوي بأسلوب عصري مؤثر يجمع بين العلم والحكمة والبساطة، كما يواصل مسيرته العلمية بالتحضير لدرجة الماجستير، سائلين الله له دوام التوفيق والسداد.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#contact" class="btn btn-gold">
+إرسال استفسار
+</a>
+
+<a href="#videos" class="btn btn-dark">
+مشاهدة الفيديوهات
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section class="section" id="about">
+
+<h2 class="section-title" data-aos="fade-up">
+نبذة عن الشيخ
+</h2>
+
+<div class="cards">
+
+<div class="card" data-aos="fade-up">
+
+<i class="fa-solid fa-mosque"></i>
+
+<h3>
+إمام وخطيب
+</h3>
+
+<p>
+يقوم فضيلة الشيخ أسامة عوف بإلقاء الخطب والدروس والمواعظ الدينية داخل المساجد، مع الحرص على نشر الفكر الوسطي الصحيح وربط الناس بكتاب الله وسنة رسوله ﷺ.
+</p>
+
+</div>
+
+<div class="card" data-aos="fade-up" data-aos-delay="100">
+
+<i class="fa-solid fa-book-quran"></i>
+
+<h3>
+رسالة دعوية
+</h3>
+
+<p>
+يسعى فضيلته إلى نشر العلم النافع والوعي الديني الصحيح، وتقديم النصائح والإرشادات التي تساعد الشباب والأسر على التمسك بالقيم الإسلامية والأخلاق الحسنة.
+</p>
+
+</div>
+
+<div class="card" data-aos="fade-up" data-aos-delay="200">
+
+<i class="fa-solid fa-graduation-cap"></i>
+
+<h3>
+التحضير للماجستير
+</h3>
+
+<p>
+يواصل الشيخ رحلته العلمية والأكاديمية من خلال التحضير لدرجة الماجستير، إيمانًا بأهمية الجمع بين الدعوة والعلم والتطوير المستمر.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Mosques -->
+
+<section class="section" id="mosques">
+
+<h2 class="section-title" data-aos="fade-up">
+المساجد التي عمل بها
+</h2>
+
+<div class="cards">
+
+<div class="card" data-aos="zoom-in">
+
+<i class="fa-solid fa-landmark-dome"></i>
+
+<h3>
+جامع الخياط
+</h3>
+
+<p>
+إمام وخطيب جامع الخياط بمدينة مسير بمحافظة كفر الشيخ.
+</p>
+
+</div>
+
+<div class="card" data-aos="zoom-in" data-aos-delay="100">
+
+<i class="fa-solid fa-landmark-dome"></i>
+
+<h3>
+مسجد الجمعية الشرعية
+</h3>
+
+<p>
+عمل فضيلته إمامًا وخطيبًا بمسجد الجمعية الشرعية بمدينة مسير.
+</p>
+
+</div>
+
+<div class="card" data-aos="zoom-in" data-aos-delay="200">
+
+<i class="fa-solid fa-landmark-dome"></i>
+
+<h3>
+مسجد النور
+</h3>
+
+<p>
+شارك فضيلته في تقديم الدروس والخطب بمسجد النور بمدينة مسير.
+</p>
+
+</div>
+
+<div class="card" data-aos="zoom-in" data-aos-delay="300">
+
+<i class="fa-solid fa-landmark-dome"></i>
+
+<h3>
+مسجد سيدي درغام
+</h3>
+
+<p>
+ألقى العديد من الدروس والمواعظ داخل مسجد سيدي درغام بمدينة مسير.
+</p>
+
+</div>
+
+<div class="card" data-aos="zoom-in" data-aos-delay="400">
+
+<i class="fa-solid fa-landmark-dome"></i>
+
+<h3>
+مسجد الشيتاني
+</h3>
+
+<p>
+قدم فضيلته العديد من الخطب والدروس بمسجد الشيتاني بالنبوي المهندس.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Counters -->
+
+<section class="section">
+
+<h2 class="section-title" data-aos="fade-up">
+أرقام وإنجازات
+</h2>
+
+<div class="counter-wrapper">
+
+<div class="counter-box" data-aos="zoom-in">
+<div class="counter" data-target="350">0</div>
+<h4>خطبة ودروس</h4>
+</div>
+
+<div class="counter-box" data-aos="zoom-in" data-aos-delay="100">
+<div class="counter" data-target="50000">0</div>
+<h4>متابع ومحب</h4>
+</div>
+
+<div class="counter-box" data-aos="zoom-in" data-aos-delay="200">
+<div class="counter" data-target="16">0</div>
+<h4>سنوات العمل</h4>
+</div>
+
+<div class="counter-box" data-aos="zoom-in" data-aos-delay="300">
+<div class="counter" data-target="500">0</div>
+<h4>محاضرة إيمانية</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- Videos -->
+
+<section class="section" id="videos">
+
+<h2 class="section-title" data-aos="fade-up">
+بعض فيديوهات الشيخ أسامة عوف
+</h2>
+
+<div class="video-links">
+
+<a href="https://vt.tiktok.com/ZSxHEKRyF/" target="_blank">
+مشاهدة الفيديو الأول
+</a>
+
+<a href="https://vt.tiktok.com/ZSxHoeys9/" target="_blank">
+مشاهدة الفيديو الثاني
+</a>
+
+<a href="https://vt.tiktok.com/ZSxHo8s4F/" target="_blank">
+مشاهدة الفيديو الثالث
+</a>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section class="section" id="contact">
+
+<h2 class="section-title" data-aos="fade-up">
+إرسال استفسار أو طلب تواصل
+</h2>
+
+<div class="contact-box" data-aos="zoom-in">
+
+<form onsubmit="sendWhatsApp(); return false;">
+
+<div class="input-group">
+<input type="text" id="name" placeholder="الاسم بالكامل" required>
+</div>
+
+<div class="input-group">
+<input type="tel" id="phone" placeholder="رقم الهاتف" required>
+</div>
+
+<div class="input-group">
+<textarea id="message" placeholder="اكتب رسالتك أو استفسارك هنا..." required></textarea>
+</div>
+
+<button class="send-btn">
+إرسال عبر واتساب
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h2>
+فضيلة الشيخ أسامة عوف
+</h2>
+
+<p>
+نسأل الله أن يجعل هذا العمل خالصًا لوجهه الكريم وأن ينفع به المسلمين في كل مكان.
+</p>
+
+<div class="socials">
+
+<a href="https://wa.me/201062171696" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="#videos">
+<i class="fab fa-tiktok"></i>
+</a>
+
+<a href="#">
+<i class="fa-solid fa-mosque"></i>
+</a>
+
+</div>
+
+<div class="creator">
+إنشاء وتصميم عماد عمرو أبوالحاج - 01069798204
+</div>
+
+</footer>
+
+<!-- Scripts -->
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+/* AOS */
+
+AOS.init({
+duration:1200,
+once:false
+});
+
+/* Counters */
+
+const counters=document.querySelectorAll('.counter');
+
+counters.forEach(counter=>{
+
+counter.innerText='0';
+
+const updateCounter=()=>{
+
+const target=+counter.getAttribute('data-target');
+const c=+counter.innerText;
+
+const increment=target/200;
+
+if(c<target){
+
+counter.innerText=`${Math.ceil(c+increment)}`;
+
+setTimeout(updateCounter,10);
+
+}else{
+
+counter.innerText=target;
+
+}
+
+};
+
+updateCounter();
+
+});
+
+/* WhatsApp Form */
+
+function sendWhatsApp(){
+
+let name=document.getElementById("name").value;
+let phone=document.getElementById("phone").value;
+let message=document.getElementById("message").value;
+
+let text=
+`الاسم: ${name}%0A`+
+`رقم الهاتف: ${phone}%0A`+
+`الرسالة: ${message}`;
+
+let url=
+`https://wa.me/201062171696?text=${text}`;
+
+window.open(url,'_blank');
+
+}
+
+/* Animated Stars */
+
+const bg=document.getElementById('bg');
+
+for(let i=0;i<120;i++){
+
+let star=document.createElement('span');
+
+star.style.left=Math.random()*100+'%';
+
+let size=Math.random()*5+2;
+
+star.style.width=size+'px';
+star.style.height=size+'px';
+
+star.style.animationDuration=
+(Math.random()*10+5)+'s';
+
+star.style.animationDelay=
+(Math.random()*5)+'s';
+
+bg.appendChild(star);
+
+}
+
+</script>
+
+</body>
+</html>
